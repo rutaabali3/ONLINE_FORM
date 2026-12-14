@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  /* Material Design 3 — Black / Navy / Light Blue Dark Tokens */
+  --md-surface: #050811;
+  --md-surface-container-lowest: #03050b;
+  --md-surface-container-low: #0a0f1e;
+  --md-surface-container: #0f172a;
+  --md-surface-container-high: #15203b;
+  --md-surface-container-highest: #1c2b4f;
+
+  --md-primary: #7dd3fc;
+  --md-on-primary: #041c2e;
+  --md-primary-container: #113457;
+  --md-on-primary-container: #cdeeff;
+
+  --md-secondary-container: #162442;
+  --md-on-secondary-container: #c7d9f7;
+
+  --md-on-surface: #eef4ff;
+  --md-on-surface-variant: #9ab0d6;
+  --md-outline: #3c507a;
+  --md-outline-variant: #222f4d;
+}
+
+body {
+  background-color: var(--md-surface);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(56, 189, 248, 0.12), transparent 65%),
+    radial-gradient(ellipse 60% 40% at 90% 10%, rgba(30, 58, 138, 0.16), transparent 60%);
+  color: var(--md-on-surface);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    background-image: none !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
